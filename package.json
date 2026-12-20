@@ -23,7 +23,7 @@
     "jquery-circle-progress": "^1.2.2",
     "node-sass": "^4.5.3",
     "owl.carousel": "^2.2.0",
-    "postcss": "^6.0.1",
+    "postcss": "^8.5.23",
     "postcss-cssnext": "^2.11.0",
     "postcss-loader": "^2.0.5",
     "progressbar.js": "^1.0.1",
